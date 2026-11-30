@@ -2,6 +2,12 @@
 
 Dashboard web lokal untuk memantau gateway, server, dan workstation yang Anda kelola. Aplikasi berjalan di Windows dengan pustaka standar Python; tidak perlu `pip install`, Node.js, atau database terpisah.
 
+## Tampilan aplikasi
+
+![Tampilan Server Monitoring Dashboard dengan satu node Localhost](docs/images/dashboard-localhost.png)
+
+Tangkapan layar dari dashboard yang memantau satu node lokal (`127.0.0.1`). Inventaris jaringan internal tidak ditampilkan.
+
 ## Fitur
 
 - Status online/offline, estimasi latensi, pencarian/filter node, dan penyegaran otomatis di browser.
