@@ -1,0 +1,12 @@
+[
+  {
+    "ip": "127.0.0.1",
+    "default_name": "Localhost",
+    "role": "workstation"
+  },
+  {
+    "ip": "192.0.2.10",
+    "default_name": "Server Contoh",
+    "role": "server"
+  }
+]

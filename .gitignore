@@ -1,0 +1,10 @@
+nodes.json
+dashboard_config.json
+dashboard_config.json.tmp
+diag_*.py
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+*.log

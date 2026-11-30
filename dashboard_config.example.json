@@ -1,0 +1,7 @@
+{
+  "telegram_schedule_enabled": false,
+  "telegram_schedule_time": "08:00",
+  "telegram_offline_alert_enabled": false,
+  "offline_check_interval_sec": 60,
+  "offline_fail_threshold": 2
+}
